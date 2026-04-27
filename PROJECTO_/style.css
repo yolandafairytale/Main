@@ -1,0 +1,293 @@
+/* Permitem alterar cores e estilos de forma centralizada */
+
+:root {
+    --cor-principal: #c8a97e; /* Cor elegante do tema casamento */
+    --cor-texto: #333; /* Cor base do texto */
+    --cor-fundo: rgba(255, 255, 255, 0.88); /* Fundo translúcido */
+    --cor-header-footer: rgba(255, 255, 255, 0.95); /* Header/Footer */
+    --fonte-principal: 'Arial', sans-serif; /* Fonte do site */
+}
+
+
+/* consistência entre navegadores */
+
+* {
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove paddings padrão */
+    box-sizing: border-box; /* Inclui padding na largura */
+}
+
+/* ---------- IMAGEM DE FUNDO GLOBAL ---------- */
+/* Aplica a mesma imagem de fundo a todas as páginas */
+
+/* ---------- BODY ---------- */
+
+body {
+    font-family: var(--fonte-principal); /* Usa a fonte definida */
+    color: var(--cor-texto); /* Cor do texto */
+    background-image: url("img/fundo.jpg");
+    background-size: cover; /* Imagem cobre o ecrã */
+    background-position: center; /* Centra a imagem */
+    background-attachment: fixed; /* Efeito parallax simples */
+} 
+
+.content {
+    padding: 40px; /* Espaço interno */
+    min-height: 70vh; /* Altura mínima */
+}
+
+p{
+    margin-bottom: 10px;
+}
+
+/* ---------- HEADER ---------- */
+
+.site-header {
+    display: flex; /* Layout flexível */
+    flex-direction: column; /* Elementos em coluna */
+    align-items: center; /* Centra horizontalmente */
+    background-color: var(--cor-header-footer);
+    padding: 20px;
+    gap: 10px; /* Espaço entre elementos */
+}
+
+
+/* Menu de navegação */
+.menu {
+    display: flex; /* Links lado a lado */
+    gap: 20px; /* Espaçamento entre links */
+}
+
+/* Links */
+.menu a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease; /* Animação suave */
+}
+
+/* Efeito hover */
+.menu a:hover {
+    color: var(--cor-principal);
+}
+
+/* ---------- MAIN ---------- */
+
+.intro {
+    background-color: var(--cor-fundo);
+    width: 70%; /* Não ocupa o ecrã todo */
+    max-width: 1000px; /* Limite em ecrãs grandes */
+    margin: 40px auto; /* Centra horizontalmente */
+    padding: 40px;
+    border-radius: 8px; /* Cantos arredondados */
+}
+.intro2{
+    background-color: var(--cor-fundo);
+    width: 70%; /* Não ocupa o ecrã todo */
+    max-width: 1000px; /* Limite em ecrãs grandes */
+    margin: 40px auto; /* Centra horizontalmente */
+    padding: 40px;
+    border-radius: 8px; /* Cantos arredondados */
+}
+
+
+/* Títulos */
+.content h2 {
+    margin-bottom: 20px;
+}
+
+h2{
+    color: #c8a97e;
+    font-style: italic;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.assistente{
+    font-weight: bold;
+}
+
+
+/* ---------- SERVIÇOS ---------- */
+
+/* ---------- SERVIÇOS (LAYOUT EM GRELHA) ---------- */
+h3{
+    font-size: 30px;
+    font-style: oblique;
+}
+
+.servicos {
+    background-color: var(--cor-fundo);
+    width: 70%; /* Não ocupa o ecrã todo */
+    max-width: 1000px; /* Limite em ecrãs grandes */
+    margin: 40px auto; /* Centra horizontalmente */
+    padding: 40px;
+    border-radius: 8px; /* Cantos arredondados */
+}
+
+.servicos-titulo {
+    text-align: center; /* Centra o título */
+    margin-bottom: 40px; /* Espaço abaixo */
+}
+
+/* Grelha dos serviços */
+.servicos-grid {
+    display: grid; /* Ativa grelha */
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas de igual largura */
+    gap: 30px; /* Espaço entre cards */
+}
+
+/* Card individual */
+.servico {
+    text-align: center; /* Conteúdo centrado */
+    padding: 20px;
+}
+
+/* Ícone */
+.servico .icon {
+    font-size: 40px; /* Tamanho do ícone */
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Título do serviço */
+.servico h4 {
+    margin-bottom: 10px;
+    color: var(--cor-principal);
+}
+
+
+.servico h4 a {
+    text-decoration: none; /* Remove sublinhado */
+    color: var(--cor-principal); /* Usa a cor do tema */
+}
+
+.servico h4 a:hover {
+    text-decoration: underline; /* Feedback visual ao passar o rato */
+}
+
+/* Texto do serviço */
+.servico p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* ---------- CAIXA DE CONTEÚDO: LISTA DE CONVIDADOS ---------- */
+/* Cria uma box separada visualmente */
+.lista{
+    background-color: rgba(18, 90, 18, 0.334); /* Fundo claro/translúcido */
+    padding: 30px; /* Espaço interno da caixa */
+    margin: 60px auto; /* Espaço acima/abaixo e centragem */
+    width: 70%; /* Largura da caixa */
+    max-width: 900px; /* Limite em ecrãs grandes */
+    border-radius: 8px; /* Cantos arredondados */
+    text-align: justify;
+}
+
+
+/* ---------- FORMULÁRIO ---------- */
+
+.contactos{
+    background-color: var(--cor-fundo);
+    width: 50%; /* Não ocupa o ecrã todo */
+    max-width: 1000px; /* Limite em ecrãs grandes */
+    margin: 40px auto; /* Centra horizontalmente */
+    padding: 40px;
+    border-radius: 8px; /* Cantos arredondados */
+}
+
+form {
+    display: flex; /* Layout flexível */
+    flex-direction: column; /* Campos em coluna */
+    justify-content: center;
+    gap: 15px;
+    max-width: 700px;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    }
+
+/* Campos */
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit; /* Usa a mesma fonte do site */
+}
+    
+
+/* Campo em foco */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cor-principal);
+}
+
+/* Botão */
+button {
+    align-self: flex-start; /* Botão não ocupa tudo */
+    background-color: var(--cor-principal);
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover no botão */
+button:hover {
+    background-color: #b89466;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: var(--cor-header-footer);
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+/* ---------- RESPONSIVO ---------- */
+/* Ajustes para ecrãs pequenos */
+
+@media (max-width: 600px) {
+
+    .menu {
+        flex-direction: column; /* Menu em coluna */
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+/* ---------- RESPONSIVO SERVIÇOS ---------- */
+
+@media (max-width: 800px) {
+    .servicos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 colunas em tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .servicos-grid {
+        grid-template-columns: 1fr;
+        /* 1 coluna em telemóveis */
+    }
+}
